@@ -5,6 +5,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -288,18 +289,18 @@ PluginComponent {
     horizontalBarPill: Component {
         Row {
             spacing: Theme.spacingXS
-            DankIcon { name: "palette"; size: root.iconSize; color: Theme.primary; anchors.verticalCenter: parent.verticalCenter }
+            DIcon { name: "palette"; size: root.iconSize; color: Theme.primary; anchors.verticalCenter: parent.verticalCenter }
             StyledText { text: root.theme.name; font.pixelSize: Theme.fontSizeSmall; color: Theme.surfaceText; anchors.verticalCenter: parent.verticalCenter }
-            DankIcon { name: "chevron_down"; size: 10; color: Theme.surfaceVariantText; anchors.verticalCenter: parent.verticalCenter }
+            DIcon { name: "chevron_down"; size: 10; color: Theme.surfaceVariantText; anchors.verticalCenter: parent.verticalCenter }
         }
     }
 
     verticalBarPill: Component {
         Column {
             spacing: Theme.spacingXS
-            DankIcon { name: "palette"; size: root.iconSize; color: Theme.primary; anchors.horizontalCenter: parent.horizontalCenter }
+            DIcon { name: "palette"; size: root.iconSize; color: Theme.primary; anchors.horizontalCenter: parent.horizontalCenter }
             StyledText { text: root.theme.name; font.pixelSize: Theme.fontSizeSmall; color: Theme.surfaceText; anchors.horizontalCenter: parent.horizontalCenter }
-            DankIcon { name: "chevron_down"; size: 10; color: Theme.surfaceVariantText; anchors.horizontalCenter: parent.horizontalCenter }
+            DIcon { name: "chevron_down"; size: 10; color: Theme.surfaceVariantText; anchors.horizontalCenter: parent.horizontalCenter }
         }
     }
 
@@ -397,7 +398,7 @@ PluginComponent {
                         height: 36
                         radius: 8
                         color: prevArea.containsMouse ? Theme.surfaceContainerHigh : "transparent"
-                        DankIcon { name: "chevron_left"; size: 18; color: Theme.surfaceText; anchors.centerIn: parent }
+                        DIcon { name: "chevron_left"; size: 18; color: Theme.surfaceText; anchors.centerIn: parent }
                         MouseArea { id: prevArea; anchors.fill: parent; hoverEnabled: true; cursorShape: Qt.PointingHandCursor; onClicked: root.prevTheme() }
                     }
 
@@ -418,7 +419,7 @@ PluginComponent {
                                 color: Theme.surfaceText
                                 anchors.verticalCenter: parent.verticalCenter
                             }
-                            DankIcon {
+                            DIcon {
                                 name: root.showTerminalPicker ? "chevron_up" : "chevron_down"
                                 size: 12
                                 color: Theme.surfaceText
@@ -440,7 +441,7 @@ PluginComponent {
                         height: 36
                         radius: 8
                         color: nextArea.containsMouse ? Theme.surfaceContainerHigh : "transparent"
-                        DankIcon { name: "chevron_right"; size: 18; color: Theme.surfaceText; anchors.centerIn: parent }
+                        DIcon { name: "chevron_right"; size: 18; color: Theme.surfaceText; anchors.centerIn: parent }
                         MouseArea { id: nextArea; anchors.fill: parent; hoverEnabled: true; cursorShape: Qt.PointingHandCursor; onClicked: root.nextTheme() }
                     }
                 }
